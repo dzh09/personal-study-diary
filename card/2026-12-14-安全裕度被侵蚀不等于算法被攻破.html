@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>安全裕度被侵蚀不等于算法被攻破</title><link rel="stylesheet" href="../assets/style.css"></head>
+<body><div class="wrap">
+<header class="top"><h1><a href="../index.html" style="color:inherit">个人知识库</a></h1>
+<nav><a href="../index.html">入库索引</a><a href="../listen.html">朗读</a><a href="../theme/%E5%85%AC%E8%80%83.html">公考</a><a href="../theme/%E7%A7%91%E6%8A%80.html">科技</a><a href="../theme/%E6%96%87%E5%AD%A6.html">文学</a><a href="../theme/%E7%A4%BE%E4%BC%9A%E8%A7%82%E5%AF%9F.html">社会观察</a><a href="../theme/%E5%9F%BA%E5%B1%82%E6%B2%BB%E7%90%86.html">基层治理</a><a href="../theme/%E4%BA%B2%E5%AF%86%E5%85%B3%E7%B3%BB.html">亲密关系</a></nav></header>
+<h1 class="page">安全裕度被侵蚀不等于算法被攻破</h1>
+<div class="meta">概念 · 科技 · 入 2026-12-14</div>
+<p class="lead">密码攻击压缩的是算法留出的冗余空间，不是直接击穿算法本身。「不构成即时威胁」与「立即迁移」能同时成立，正因为这一轮的动机是安全裕度被削薄、风险评估失效，而不是算法已被攻破。</p>
+<div class="meta">原文：<a href="https://www.huxiu.com/article/4911958.html" target="_blank" rel="noopener noreferrer">AI发现加密弱点，后量子迁移被迫提速 ↗</a></div>
+<div class="note-line">全文不入站，仅给原刊链接</div>
+<p><strong>术语出处</strong>：Coinbase 密码学负责人耶胡达·林德尔（Yehuda Lindell）判断，这类攻击「侵蚀了 256 位椭圆曲线和基于配对的密码学的安全裕度，尽管尚不实用」。这句话是全篇的判据来源——<strong>侵蚀裕度与攻破是两个概念</strong>。</p>
+<p><strong>为什么两者能并存</strong>：密码系统本身留有较大冗余，攻击压缩冗余空间，并不等于把锁打开。于是官方可以说「不构成即时威胁」，产业界可以同时启动迁移：前者说的是现状，后者说的是裕度不再宽裕之后的预期。</p>
+<p><strong>两条路线不能混为一谈</strong>（这是市场第一天恐慌的根源）：</p>
+<ul><li>公开的那条：11 月 30 日 Anthropic 公开四篇格密码学论文与可复现的 Lean 4 代码，21 位密码学家组成的 CIRG 评估其计算量「星系级」、现实参数下不可行。</li><li>未公开的那条：12 月 5 日联合声明所指，属<strong>经典攻击、不需要量子计算机</strong>，算法至今未披露。据《纽约时报》12 月 7 日引述，涉及椭圆曲线密码学（ECC），Anthropic 10 月首现、OpenAI 11 月基本复现，「似乎只影响到较弱版本」。</li></ul>
+<p><strong>判据线</strong>：读到「攻破／破解／失效」这类词先分档——是算法被击穿，还是参数裕度被压缩，还是仅在某组弱参数上成立。三档对应的动作完全不同：前者要立刻停用，中者要排迁移，后者只需改参数配置。</p>
+<p><strong>一句话可迁移</strong>：任何依赖「留余量」的系统（加密、冗余容量、安全库存），真正的风险信号是余量被吃掉的速率，不是被击穿的那一天。</p>
+<h2>相关笔记</h2>
+<ul><li><a href="card/2026-12-14-P256%E5%BC%83%E7%94%A8%E6%97%B6%E9%97%B4%E8%A1%A8%E4%B8%8E%E8%BF%81%E7%A7%BB%E5%89%8D%E7%A7%BB.html">P256弃用时间表与迁移前移</a> — 裕度焦虑落到产业上的具体动作</li><li><a href="card/2026-12-14-%E5%90%8E%E9%87%8F%E5%AD%90%E8%BF%81%E7%A7%BB%E5%85%88%E7%9B%98%E7%82%B9%E5%AF%86%E7%A0%81%E8%B5%84%E4%BA%A7.html">后量子迁移先盘点密码资产</a> — 知道自己依赖什么，才谈得上算裕度</li><li><a href="theme/%E7%A7%91%E6%8A%80.html">主题-科技</a> — 主题地图</li></ul>
+<h2>待办</h2>
+<ul><li>未披露的算法究竟影响哪些曲线、参数与库，是这轮迁移最大的未知变量；CIRG 报告的两个脚注值得读原文（第二个脚注自陈「我们使用了 AI 模型来帮助优化当前攻击，并估算其成本」）。</li><li>「指数时间假设（ETH）被否证」这一说法来自转述，属计算复杂性理论的基础性假设，需回一手论文核对，不宜直接引用。</li></ul>
+<a class="back" href="theme/%E7%A7%91%E6%8A%80.html">← 主题：科技</a>
+<footer>个人知识库 · 由本地 Obsidian 库自动生成 · 仅收录提炼卡片，原文存档不公开</footer>
+</div></body></html>

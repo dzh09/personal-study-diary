@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>P256弃用时间表与迁移前移</title><link rel="stylesheet" href="../assets/style.css"></head>
+<body><div class="wrap">
+<header class="top"><h1><a href="../index.html" style="color:inherit">个人知识库</a></h1>
+<nav><a href="../index.html">入库索引</a><a href="../listen.html">朗读</a><a href="../theme/%E5%85%AC%E8%80%83.html">公考</a><a href="../theme/%E7%A7%91%E6%8A%80.html">科技</a><a href="../theme/%E6%96%87%E5%AD%A6.html">文学</a><a href="../theme/%E7%A4%BE%E4%BC%9A%E8%A7%82%E5%AF%9F.html">社会观察</a><a href="../theme/%E5%9F%BA%E5%B1%82%E6%B2%BB%E7%90%86.html">基层治理</a><a href="../theme/%E4%BA%B2%E5%AF%86%E5%85%B3%E7%B3%BB.html">亲密关系</a></nav></header>
+<h1 class="page">P256弃用时间表与迁移前移</h1>
+<div class="meta">案例 · 科技 · 入 2026-12-14</div>
+<p class="lead">Chrome 与 Edge 自 2027-03-15 不再信任 P-256 根证书与中间 CA，Cloudflare 把迁移从 2029 提前到 2027。这算法十年前被劝退，新证书仍占 27.5%。</p>
+<div class="meta">原文：<a href="https://www.huxiu.com/article/4911958.html" target="_blank" rel="noopener noreferrer">AI发现加密弱点，后量子迁移被迫提速 ↗</a></div>
+<div class="note-line">全文不入站，仅给原刊链接</div>
+<p><strong>时间线（产业自己排的，不是监管排的）</strong>：</p>
+<ul><li>12 月 3 日，谷歌宣布 Chrome 自 <strong>2027-03-15</strong> 起不再信任使用 ECDSA P-256 密钥的根证书或中间 CA；次日微软宣布 Edge 同步，适用于基于 WebView2 构建的应用；Mozilla 表示正在评估逐步淘汰 P-256，<strong>未设期限</strong>。</li><li>谷歌公告未给技术理由，只说「反映增加的紧迫性」，并建议新证书由符合 CNSA 1.0 的 CA 签发（CNSA 是 NSA 的商用国家安全算法套件）。</li><li>Cloudflare 把全面迁移目标从 <strong>2029 提前至 2027</strong>；Google Cloud 仍定 2029。</li><li>两家公司自身系统的迁移计划也从「原定数年后」提前到 <strong>2027 年上半年</strong>。</li></ul>
+<p><strong>关键数字</strong>：P-256 在 2015 年就被 NSA 移出推荐列表，但据谷歌援引的统计，2026 年 11 月新签发的 TLS 证书中仍有 <strong>27.5%</strong> 由使用 P-256 密钥的 CA 直接签发；Cloudflare 网络中 <strong>73%</strong> 的用户连接已用后量子加密，证书验证仍走传统算法。</p>
+<p><strong>这组数字说明什么</strong>：一条「十年前就被劝退」的算法，在离弃用只剩一年多时还占近三成新签发量。安全建议与工程现实之间的时滞不是几年，是十年；决定切换时点的从来不是技术公告，而是 CA 生态与终端固件能不能跟上。</p>
+<p><strong>尾部风险另算一笔</strong>：据渣打援引 Presidio Bitcoin 估算，若现在就有算力足够的量子计算机，约 650 万枚比特币面临风险，其中约 200 万枚存放在公钥已暴露的自托管地址、在去中心化治理下无法强制迁移；渣打据此把比特币年底目标价下调 40% 至 6 万美元，并把 2027—2030 目标价整体减半。九名比特币核心开发者承诺 2027 年 1 月底前提交后量子 BIP 草案，Solana 定 2027 年 3 月底、以太坊定 2027 年底。</p>
+<h2>相关笔记</h2>
+<ul><li><a href="card/2026-12-14-%E5%AE%89%E5%85%A8%E8%A3%95%E5%BA%A6%E8%A2%AB%E4%BE%B5%E8%9A%80%E4%B8%8D%E7%AD%89%E4%BA%8E%E7%AE%97%E6%B3%95%E8%A2%AB%E6%94%BB%E7%A0%B4.html">安全裕度被侵蚀不等于算法被攻破</a> — 这轮时间表前移的理由，不是算法已破</li><li><a href="card/2026-12-14-%E5%90%8E%E9%87%8F%E5%AD%90%E8%BF%81%E7%A7%BB%E5%85%88%E7%9B%98%E7%82%B9%E5%AF%86%E7%A0%81%E8%B5%84%E4%BA%A7.html">后量子迁移先盘点密码资产</a> — 一年半之内要完成的到底是什么工作</li><li><a href="theme/%E7%A7%91%E6%8A%80.html">主题-科技</a> — 主题地图</li></ul>
+<h2>待办</h2>
+<ul><li>2027-03-15 之后受影响的实际范围（多少站点、多少内网设备）尚无测算，只能等真实断连数据。</li><li>「27.5% 由 P-256 CA 直接签名」的统计口径（按证书数还是按流量）需回谷歌公告核对。</li></ul>
+<a class="back" href="theme/%E7%A7%91%E6%8A%80.html">← 主题：科技</a>
+<footer>个人知识库 · 由本地 Obsidian 库自动生成 · 仅收录提炼卡片，原文存档不公开</footer>
+</div></body></html>
